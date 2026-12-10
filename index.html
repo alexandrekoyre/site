@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Авторский исследовательский проект Дарьи Дроздовой об Александре Койре.">
+  <title>Александр Койре — исследовательский проект</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f2eb;
+      color: #292923;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 25px 8%;
+      border-bottom: 1px solid #d8d1c5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .author {
+      color: #786b5d;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 100px auto;
+      padding: 0 30px;
+    }
+
+    .eyebrow {
+      color: #8b765f;
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(48px, 8vw, 88px);
+      font-weight: normal;
+      line-height: 1.1;
+      margin: 25px 0 10px;
+    }
+
+    h2 {
+      font-size: 27px;
+      font-weight: normal;
+      color: #796c5c;
+    }
+
+    .intro {
+      max-width: 680px;
+      margin-top: 55px;
+      font-size: 19px;
+      color: #514d46;
+    }
+
+    .navigation {
+      margin-top: 75px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 45px;
+      border-top: 1px solid #cfc7ba;
+    }
+
+    .navigation a {
+      display: block;
+      padding: 20px 0;
+      border-bottom: 1px solid #cfc7ba;
+      color: #39352f;
+      text-decoration: none;
+      font-size: 19px;
+    }
+
+    .navigation a:hover {
+      color: #986d4e;
+    }
+
+    footer {
+      border-top: 1px solid #d8d1c5;
+      padding: 30px 8%;
+      color: #786b5d;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 20px;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      main {
+        margin: 65px auto;
+      }
+
+      .navigation {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div>Исследовательский проект</div>
+    <div class="author">Дарья Дроздова</div>
+  </header>
+
+  <main>
+    <div class="eyebrow">История философии и науки</div>
+
+    <h1>Александр Койре</h1>
+
+    <h2>Жизнь. Тексты. Исследования.</h2>
+
+    <div class="intro">
+      <p>
+        Александр Койре — историк философии и науки,
+        исследователь интеллектуальной истории Нового времени.
+      </p>
+
+      <p>
+        Этот сайт посвящён жизни, творчеству и научному
+        наследию Александра Койре. Здесь представлены
+        исследовательские материалы, библиография,
+        тексты и документы, связанные с его именем.
+      </p>
+
+      <p>
+        Автор проекта — Дарья Дроздова.
+      </p>
+    </div>
+
+    <nav class="navigation">
+      <a href="#">Биография ↗</a>
+      <a href="#">Хронология жизни ↗</a>
+      <a href="#">Библиография ↗</a>
+      <a href="#">Исследования ↗</a>
+      <a href="#">Тексты и документы ↗</a>
+      <a href="#">Об авторе проекта ↗</a>
+    </nav>
+  </main>
+
+  <footer>
+    © Дарья Дроздова · Исследовательский проект об Александре Койре
+  </footer>
+
+</body>
+</html>
