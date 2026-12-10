@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Александр Койре — Дарья Дроздова</title>
-<meta name="description" content="Авторский исследовательский проект Дарьи Дроздовой об Александре Койре.">
+<meta name="description" content="Исследовательский проект Дарьи Дроздовой об Александре Койре.">
 
 <style>
 * { box-sizing: border-box; }
@@ -13,128 +13,192 @@
 body {
   margin: 0;
   background: #fff;
-  color: #222;
+  color: #292d32;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.65;
 }
 
 header {
-  max-width: 1160px;
+  max-width: 1200px;
   margin: auto;
-  padding: 27px 30px;
+  padding: 28px 35px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
 .logo {
-  font-size: 23px;
+  font-size: 25px;
 }
 
 .author {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
+  font: 11px Arial, sans-serif;
   letter-spacing: 1.5px;
-  color: #666;
+  color: #647181;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #777;
 }
 
 hr {
   border: 0;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #dfe2e5;
   margin: 0;
 }
 
-main {
-  max-width: 1160px;
-  margin: 65px auto 100px;
-  padding: 0 30px;
+nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 22px 35px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
 }
 
-.eyebrow {
-  font: 11px Arial, sans-serif;
-  letter-spacing: 2px;
-  color: #777;
-  text-transform: uppercase;
-  margin-bottom: 30px;
+nav a {
+  display: block;
+  padding: 9px 17px;
+  background: #f1f2f3;
+  border: 1px solid #e3e5e7;
+  border-radius: 3px;
+  color: #39434d;
+  font: 13px Arial, sans-serif;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+
+nav a:hover,
+nav a.active {
+  background: #526477;
+  border-color: #526477;
+  color: #fff;
+}
+
+main {
+  max-width: 1200px;
+  margin: 25px auto 100px;
+  padding: 0 35px;
 }
 
 .hero {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 65px;
   align-items: center;
 }
 
 .portrait {
   width: 100%;
-  max-width: 460px;
+  max-width: 490px;
   height: auto;
   display: block;
 }
 
+.eyebrow {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #7b8792;
+  margin-bottom: 25px;
+}
+
 h1 {
-  font-size: clamp(42px, 6vw, 70px);
+  font-size: clamp(43px, 6vw, 72px);
   font-weight: normal;
-  line-height: 1.08;
-  margin: 0 0 12px;
+  line-height: 1.1;
+  margin: 0 0 15px;
 }
 
 .dates {
-  color: #777;
-  font-size: 17px;
+  font-size: 18px;
+  color: #78838d;
   margin-bottom: 35px;
 }
 
 .subtitle {
-  font-size: 23px;
-  margin-bottom: 25px;
+  font-size: 24px;
+  margin-bottom: 22px;
 }
 
 .description {
   font-size: 17px;
-  color: #555;
-  max-width: 440px;
+  color: #535b63;
+  max-width: 480px;
 }
 
 .project-author {
-  margin-top: 45px;
+  margin-top: 42px;
   font-size: 14px;
-  color: #777;
+  color: #647181;
 }
 
-.sections {
+.introduction {
+  max-width: 780px;
   margin-top: 85px;
-  border-top: 1px solid #ccc;
+  padding-top: 35px;
+  border-top: 1px solid #dfe2e5;
 }
 
-.sections a {
-  display: flex;
-  justify-content: space-between;
-  padding: 18px 4px;
-  border-bottom: 1px solid #ddd;
-  text-decoration: none;
-  color: #292929;
-  font-size: 19px;
+.introduction h2 {
+  font-size: 26px;
+  font-weight: normal;
 }
 
-.sections a:hover {
-  color: #777;
+.introduction p {
+  font-size: 17px;
+  color: #535b63;
 }
 
 footer {
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #dfe2e5;
   padding: 30px;
   text-align: center;
   font-size: 13px;
-  color: #777;
+  color: #7a838b;
 }
 
 @media(max-width: 700px) {
-  header { padding: 20px; }
-  main { margin-top: 40px; padding: 0 20px; }
-  .hero { grid-template-columns: 1fr; gap: 30px; }
-  .portrait { max-width: 100%; }
-  .sections { margin-top: 55px; }
+  header {
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .logo { font-size: 20px; }
+
+  .author {
+    font-size: 9px;
+    text-align: right;
+  }
+
+  nav {
+    padding: 15px 20px 25px;
+    gap: 7px;
+  }
+
+  nav a {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  main {
+    margin-top: 15px;
+    padding: 0 20px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .portrait {
+    max-width: 100%;
+  }
+
+  .introduction {
+    margin-top: 55px;
+  }
 }
 </style>
 </head>
@@ -142,15 +206,26 @@ footer {
 <body>
 
 <header>
-  <div class="logo">Александр Койре</div>
-  <div class="author">ИССЛЕДОВАТЕЛЬСКИЙ ПРОЕКТ · Д. ДРОЗДОВА</div>
+  <div>
+    <div class="logo">Александр Койре</div>
+    <div class="tagline">Исследовательский проект</div>
+  </div>
+  <div class="author">ДАРЬЯ ДРОЗДОВА</div>
 </header>
 
 <hr>
 
-<main>
+<nav>
+  <a href="index.html" class="active">Главная</a>
+  <a href="biography.html">Биография</a>
+  <a href="chronology.html">Хронология</a>
+  <a href="bibliography.html">Библиография</a>
+  <a href="research.html">Исследования</a>
+  <a href="texts.html">Тексты и документы</a>
+  <a href="about.html">Об авторе</a>
+</nav>
 
-  <div class="eyebrow">История философии и науки</div>
+<main>
 
   <section class="hero">
 
@@ -163,6 +238,10 @@ footer {
     </div>
 
     <div>
+      <div class="eyebrow">
+        История философии и науки
+      </div>
+
       <h1>Александр Койре</h1>
 
       <div class="dates">1892–1964</div>
@@ -192,14 +271,21 @@ footer {
 
   </section>
 
-  <nav class="sections">
-    <a href="#"><span>Биография</span><span>→</span></a>
-    <a href="#"><span>Хронология жизни</span><span>→</span></a>
-    <a href="#"><span>Библиография</span><span>→</span></a>
-    <a href="#"><span>Исследования</span><span>→</span></a>
-    <a href="#"><span>Тексты и документы</span><span>→</span></a>
-    <a href="#"><span>Об авторе проекта</span><span>→</span></a>
-  </nav>
+  <section class="introduction">
+    <h2>О проекте</h2>
+
+    <p>
+      Сайт посвящён жизни и творчеству Александра Койре,
+      его основным произведениям и интеллектуальному
+      наследию.
+    </p>
+
+    <p>
+      Здесь представлены исследовательские работы
+      Дарьи Дроздовой, библиографические материалы,
+      тексты и документы, связанные с именем Койре.
+    </p>
+  </section>
 
 </main>
 
